@@ -1,0 +1,10 @@
+pandas
+numpy
+yfinance
+mysql-connector-python
+matplotlib
+mplfinance
+jupyter
+feedparser
+html2text
+transformers[torch]
